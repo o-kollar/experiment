@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Push Experiment</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111111">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.5}button{padding:.7rem 1.2rem;margin:.3rem .3rem .3rem 0;border-radius:999px;border:1px solid #111;background:#111;color:#fff;cursor:pointer}button.secondary{background:#fff;color:#111}textarea{width:100%;height:140px;font-family:monospace;font-size:12px}#status{color:#555}</style>
+</head><body>
+<h1>Push Experiment</h1>
+<p id="status">Loading…</p>
+<button id="subscribe">Enable notifications &amp; subscribe</button>
+<button id="test" class="secondary">Test local notification</button>
+<h2>Your subscription</h2>
+<p>Copy this JSON into the GitHub Actions secret <code>PUSH_SUBSCRIPTION</code>.</p>
+<textarea id="subscription" readonly placeholder="Subscribe first…"></textarea>
+<button id="copy" class="secondary">Copy subscription JSON</button>
+<script src="app.js"></script>
+</body></html>
